@@ -1,0 +1,28 @@
+MCP SERVER DEMO — LIVE TEST TRANSCRIPT
+Video: How to Build an MCP Server in 10 Minutes (Agentic AI channel)
+Date: 2026-12-23
+Environment: Python 3.12.3, mcp SDK 1.30.0 (pip install 'mcp<2')
+Command: .venv/bin/python test_client.py
+------------------------------------------------------------
+Processing request of type ListToolsRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+Processing request of type CallToolRequest
+=== 1. INITIALIZE (handshake) ===
+Server name   : my-first-server
+Server version: 1.30.0
+Protocol      : 2025-11-25
+
+=== 2. LIST TOOLS ===
+- greet: Say hello to someone by name.
+- add: Add two numbers together.
+- current_time: Get the current date and time on this computer.
+
+=== 3. CALL TOOLS ===
+greet(name='Basel')      -> Hello, Basel! Welcome to the world of MCP.
+add(a=40, b=2)           -> 42
+current_time()           -> Wednesday 23 December 2026, 00:22:36
+
+All three tools answered. The server works.
+------------------------------------------------------------
+Exit code: 0
